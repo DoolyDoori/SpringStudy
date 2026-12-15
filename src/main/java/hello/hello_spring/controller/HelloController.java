@@ -38,6 +38,7 @@ public class HelloController {
     }
 
     static class Hello {
+        //Java Bean Convention 자바 빈 규약, 프로퍼티 방식)
         private String name;
 
         public String getName() {
